@@ -19,18 +19,20 @@ class MyAccountScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    
     // Definición de datos de ejemplo (Hardcoded)
-    const String nombre = 'Fulano';
-    const String apellidos = '123';
-    const String correo = 'fulano123@gmail.com';
-    const String telefono = '12344567890';
-    const String fechaNacimiento = '01/01/2000';
-    const String codigoPostal = '40024';
-    const String genero = 'Femenino';
+    const String nombre = 'Usuario';
+    const String apellidos = 'Prueba';
+    const String correo = 'usuarioprueba@gmail.com';
+    const String telefono = '7331120518';
+    const String fechaNacimiento = '10/11/2004';
+    const String codigoPostal = '40080';
+    const String genero = 'Masculino';
 
     return Scaffold(
       // AppBar para el título "Mi Cuenta"
       appBar: AppBar(
+        automaticallyImplyLeading: false, 
         title: const Text('Mi Cuenta', style: TextStyle(fontWeight: FontWeight.bold)),
         centerTitle: true,
         backgroundColor: Colors.white, // Fondo blanco para un look limpio

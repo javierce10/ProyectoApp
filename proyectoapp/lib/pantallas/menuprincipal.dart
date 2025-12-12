@@ -1,7 +1,12 @@
 import 'package:flutter/material.dart';
+import 'package:proyectoapp/pantallas/notificaciones.dart';
+import 'package:proyectoapp/pantallas/recompensas.dart';
 import 'personalizacionproduct.dart';
+
 // 🛑 IMPORTAR AQUI EL ARCHIVO DE CUENTA
-import 'micuenta.dart'; // Asegúrate de que la ruta sea correcta
+import 'micuenta.dart';
+import 'carrito.dart'; 
+
 
 // --- WIDGET ESTADO (StatefulWidget) ---
 class MenuPrincipalScreen extends StatefulWidget {
@@ -16,18 +21,18 @@ class _MenuPrincipalScreenState extends State<MenuPrincipalScreen> {
   int _selectedIndex = 0;
 
   // 🛑 2. Definición de las pantallas que puede mostrar la BottomNavigationBar
-  // Usaremos un Listado de Widgets
+
   static const List<Widget> _widgetOptions = <Widget>[
-    // 0: Pantalla de Inicio (Tú contenido actual de menú)
+    // 0: Pantalla de Inicio
     _MenuContent(), 
     // 1: Recompensas (Placeholder)
-    Center(child: Text('Recompensas', style: TextStyle(fontSize: 30))),
+    RecompensasScreen(),
     // 2: Carrito (Placeholder)
-    Center(child: Text('Carrito', style: TextStyle(fontSize: 30))),
+    CarritoScreen(), 
     // 3: Notificaciones (Placeholder)
-    Center(child: Text('Notificaciones', style: TextStyle(fontSize: 30))),
+    NotificacionesScreen(),
     // 4: Pantalla de Perfil/Cuenta
-    MyAccountScreen(), // ⬅️ Tu widget de cuenta
+    MyAccountScreen(),
   ];
 
   // 🛑 3. Función que se llama cuando se toca un ítem
